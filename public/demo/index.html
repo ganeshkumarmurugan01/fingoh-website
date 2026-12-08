@@ -372,7 +372,7 @@
     <div class="sidebar-section">
       <div class="sidebar-section-label">Intelligence</div>
       <div class="nav-item active" onclick="showScreen('dashboard')">
-        <span class="icon">🧠</span> VP Dashboard
+        <span class="icon">🧠</span> Intelligence Dashboard
       </div>
       <div class="nav-item" onclick="showScreen('pipeline')">
         <span class="icon">📊</span> Pipeline Intel
@@ -418,7 +418,7 @@
   <div class="main">
     <div class="topbar" id="topbar">
       <div>
-        <div class="topbar-title" id="topbar-title">VP Intelligence Dashboard</div>
+        <div class="topbar-title" id="topbar-title">Intelligence Dashboard</div>
         <div class="topbar-sub" id="topbar-sub">Thursday, Dec 4, 2026 · Week 49 of Q4</div>
       </div>
       <div class="topbar-right">
@@ -2821,7 +2821,7 @@ function showScreen(id) {
   const map = { dashboard: 0, pipeline: 1, signals: 2, revenue: 3, reps: 4, account360: 5, settings: 6, field: 7 };
   if (map[id] !== undefined) document.querySelectorAll('.nav-item')[map[id]].classList.add('active');
   const titles = {
-    dashboard: ['VP Intelligence Dashboard', 'Thursday, Dec 4, 2026 · Week 49 of Q4'],
+    dashboard: ['Intelligence Dashboard', 'Thursday, Dec 4, 2026 · Week 49 of Q4'],
     pipeline: ['Pipeline Intelligence', '33 accounts · FI-ranked and tension-flagged'],
     signals: ['Signal Feed', '12 new signals in the last 24 hours'],
     revenue: ['Revenue Intelligence', 'Leading indicators · Risk view · Rep performance'],
